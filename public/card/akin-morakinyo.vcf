@@ -1,10 +1,13 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Morakinyo;Akin;;;Ph.D.
+N:Morakinyo;Akin;;;(Ph.D)
 FN:Akin Morakinyo (Ph.D)
 ORG:MyRegista Limited
-TEL;TYPE=CELL,VOICE:+13463768706
-EMAIL;TYPE=WORK,INTERNET:akinmorakinyo@myregista.com
+TITLE:Chief Executive Officer
+TEL;TYPE=CELL,VOICE:+2349077452442
+TEL;TYPE=WORK,VOICE:+13463768706
+EMAIL;TYPE=INTERNET,WORK:akinmorakinyo@myregista.com
 URL:https://myregista.com
-ADR;TYPE=WORK:;Suite 18/18A\, East Pavilion;Tafawa Balewa Square;Lagos Island;Lagos;;Nigeria
+ADR;TYPE=WORK:;;18/18A East Pavilion\, Tafawa Balewa Square;Lagos Island;Lagos;;Nigeria
+NOTE:Met at the Registrar of Trade Unions annual workshop\, Abuja\, 8 to 9 December 2026. Paper: Data\, Transparency and Financial Inclusion.
 END:VCARD
